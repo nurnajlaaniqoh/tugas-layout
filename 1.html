@@ -4,97 +4,149 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Informasi Kampus</title>
+    <title>Landing Page - Blue Sky</title>
 
+    <!-- Nama: Nur Najla Aniqoh -->
+    
     <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="bg-gray-100">
+<body class="bg-blue-50 text-slate-700">
 
     <!-- Navbar -->
-    <nav class="bg-blue-700 text-white p-4">
+    <nav class="bg-white shadow-sm px-8 py-5">
         <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <h1 class="text-xl font-bold">KampusKu</h1>
+            <h1 class="text-2xl font-bold text-blue-500">BlueSky.</h1>
 
-            <div class="flex gap-6">
-                <a href="#" class="hover:text-blue-200">Beranda</a>
-                <a href="#about" class="hover:text-blue-200">Tentang</a>
-                <a href="#informasi" class="hover:text-blue-200">Informasi</a>
+            <div class="hidden md:flex gap-8">
+                <a href="#home" class="hover:text-blue-500">Home</a>
+                <a href="#about" class="hover:text-blue-500">About</a>
+                <a href="#services" class="hover:text-blue-500">Services</a>
             </div>
+
+            <a href="#contact" class="bg-blue-400 text-white px-5 py-2 rounded-full hover:bg-blue-500">
+                Contact
+            </a>
         </div>
     </nav>
 
     <!-- Hero Section -->
-    <section class="bg-blue-100 py-20 text-center">
-        <h2 class="text-4xl font-bold text-blue-800">
-            Selamat Datang di KampusKu
-        </h2>
+    <section id="home" class="max-w-6xl mx-auto px-8 py-20">
+        <div class="grid md:grid-cols-2 gap-10 items-center">
 
-        <p class="mt-4 text-gray-600">
-            Temukan berbagai informasi dan kegiatan kampus di sini.
-        </p>
+            <div>
+                <p class="text-blue-500 font-semibold mb-3">
+                    WELCOME TO BLUESKY
+                </p>
 
-        <button class="mt-6 bg-blue-700 text-white px-6 py-3 rounded-lg">
-            Pelajari Selengkapnya
-        </button>
+                <h2 class="text-4xl md:text-5xl font-bold leading-tight text-slate-800 mb-5">
+                    Create Your
+                    <span class="text-blue-400">Beautiful</span>
+                    Digital World
+                </h2>
+
+                <p class="text-slate-500 leading-relaxed mb-8">
+                    Selamat datang di BlueSky. Tempat untuk mengenal
+                    dunia digital dengan tampilan yang sederhana,
+                    nyaman, dan menyenangkan.
+                </p>
+
+                <a href="#about" class="bg-blue-400 text-white px-7 py-3 rounded-full hover:bg-blue-500">
+                    Get Started
+                </a>
+            </div>
+
+            <div class="bg-blue-100 rounded-3xl p-10 text-center">
+                <div class="bg-white rounded-2xl p-10 shadow-sm">
+                    <span class="text-7xl">☁️</span>
+                    <h3 class="text-2xl font-bold text-blue-500 mt-5">
+                        Blue Sky
+                    </h3>
+                    <p class="text-slate-500 mt-2">
+                        Simple, Fresh, and Creative
+                    </p>
+                </div>
+            </div>
+
+        </div>
     </section>
 
-    <!-- About -->
-    <section id="about" class="max-w-6xl mx-auto py-12 px-6">
-        <h2 class="text-2xl font-bold text-gray-800 text-center">
-            Tentang Kami
-        </h2>
+    <!-- About Section -->
+    <section id="about" class="bg-white py-16 px-8">
+        <div class="max-w-6xl mx-auto text-center">
+            <h2 class="text-3xl font-bold text-slate-800 mb-4">
+                About Us
+            </h2>
 
-        <h1>Layout Percobaan Pertama</h1>
-<p>Ini adalah halaman dari branch layout-1.</p>
-
-        <p class="text-center text-gray-600 mt-4">
-            KampusKu merupakan website yang menyediakan informasi
-            seputar pendidikan, kegiatan, dan berita kampus.
-        </p>
+            <p class="max-w-2xl mx-auto text-slate-500 leading-relaxed">
+                BlueSky merupakan contoh website landing page
+                yang dibuat menggunakan HTML dan Tailwind CSS.
+                Website ini memiliki desain yang bersih dan responsif.
+            </p>
+        </div>
     </section>
 
-    <!-- Card Informasi -->
-    <section id="informasi" class="max-w-6xl mx-auto py-12 px-6">
-        <h2 class="text-2xl font-bold text-center mb-8">
-            Informasi Kampus
-        </h2>
+    <!-- Services Section -->
+    <section id="services" class="max-w-6xl mx-auto px-8 py-16">
+        <div class="text-center mb-10">
+            <h2 class="text-3xl font-bold text-slate-800">
+                Our Features
+            </h2>
+            <p class="text-slate-500 mt-2">
+                Beberapa fitur sederhana dari website kami.
+            </p>
+        </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="grid md:grid-cols-3 gap-6">
 
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Akademik
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Informasi jadwal kuliah dan kegiatan akademik.
+            <div class="bg-white p-7 rounded-2xl shadow-sm text-center">
+                <span class="text-4xl">🎨</span>
+                <h3 class="font-bold text-xl mt-4 mb-2">Creative Design</h3>
+                <p class="text-slate-500">
+                    Tampilan menarik dengan warna yang nyaman.
                 </p>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Organisasi
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Informasi organisasi dan kegiatan mahasiswa.
+            <div class="bg-white p-7 rounded-2xl shadow-sm text-center">
+                <span class="text-4xl">📱</span>
+                <h3 class="font-bold text-xl mt-4 mb-2">Responsive</h3>
+                <p class="text-slate-500">
+                    Dapat menyesuaikan ukuran layar perangkat.
                 </p>
             </div>
 
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Pengumuman
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Berbagai pengumuman terbaru dari kampus.
+            <div class="bg-white p-7 rounded-2xl shadow-sm text-center">
+                <span class="text-4xl">💡</span>
+                <h3 class="font-bold text-xl mt-4 mb-2">Easy to Use</h3>
+                <p class="text-slate-500">
+                    Website sederhana dan mudah digunakan.
                 </p>
             </div>
 
         </div>
     </section>
 
+    <!-- Contact Section -->
+    <section id="contact" class="bg-blue-100 py-14 text-center px-8">
+        <h2 class="text-3xl font-bold text-slate-800 mb-3">
+            Let's Connect!
+        </h2>
+
+        <p class="text-slate-600 mb-6">
+            Terima kasih sudah mengunjungi website BlueSky.
+        </p>
+
+        <a href="mailto:hello@example.com"
+           class="bg-blue-500 text-white px-7 py-3 rounded-full hover:bg-blue-600">
+            Contact Us
+        </a>
+    </section>
+
     <!-- Footer -->
-    <footer class="bg-blue-700 text-white text-center p-5">
-        <p>&copy; 2026 KampusKu. Semua Hak Dilindungi.</p>
+    <footer class="bg-white py-5 text-center">
+        <p class="text-slate-500 text-sm">
+            © 2026 BlueSky. Created with HTML & Tailwind CSS.
+        </p>
     </footer>
 
 </body>
