@@ -2,97 +2,101 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Website Informasi Kampus</title>
-
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Grid Layout - Blue Sky</title>
+  <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
 </head>
 
-<body class="bg-gray-100">
+<body class="min-h-screen bg-blue-50 text-slate-700">
 
-    <!-- Navbar -->
-    <nav class="bg-blue-700 text-white p-4">
-        <div class="max-w-6xl mx-auto flex justify-between items-center">
-            <h1 class="text-xl font-bold">KampusKu</h1>
+  <!-- Nama: Nur Najla Aniqoh -->
 
-            <div class="flex gap-6">
-                <a href="#" class="hover:text-blue-200">Beranda</a>
-                <a href="#about" class="hover:text-blue-200">Tentang</a>
-                <a href="#informasi" class="hover:text-blue-200">Informasi</a>
-            </div>
+  <!-- Navbar -->
+  <nav class="bg-white shadow-sm px-6 py-4 flex justify-between items-center">
+    <h1 class="text-xl font-bold text-blue-600">BlueSky</h1>
+    <div class="flex gap-5 text-sm">
+      <a href="#" class="hover:text-blue-500">Beranda</a>
+      <a href="#" class="hover:text-blue-500">Kategori</a>
+      <a href="#" class="hover:text-blue-500">Tentang</a>
+    </div>
+  </nav>
+
+  <!-- Layout Utama -->
+  <div class="max-w-6xl mx-auto p-6 grid grid-cols-1 md:grid-cols-4 gap-6">
+
+    <!-- Sidebar -->
+    <aside class="bg-white rounded-xl p-5 shadow-sm">
+      <h2 class="font-bold text-blue-600 text-lg mb-4">Menu</h2>
+
+      <ul class="space-y-3">
+        <li><a href="#" class="block p-3 rounded-lg bg-blue-100 text-blue-700">Dashboard</a></li>
+        <li><a href="#" class="block p-3 rounded-lg hover:bg-blue-50">Artikel</a></li>
+        <li><a href="#" class="block p-3 rounded-lg hover:bg-blue-50">Galeri</a></li>
+        <li><a href="#" class="block p-3 rounded-lg hover:bg-blue-50">Pengaturan</a></li>
+      </ul>
+    </aside>
+
+    <!-- Konten -->
+    <main class="md:col-span-3">
+      <div class="mb-6">
+        <h2 class="text-2xl font-bold text-blue-700">Jelajahi Dunia Kreatif</h2>
+        <p class="text-slate-500 mt-2">Temukan berbagai informasi dan inspirasi menarik.</p>
+      </div>
+
+      <!-- Grid Cards -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-blue-100 rounded-lg flex items-center justify-center text-4xl">📚</div>
+          <h3 class="font-bold mt-4">Pendidikan</h3>
+          <p class="text-sm text-slate-500 mt-2">Informasi dan pengetahuan untuk menambah wawasan.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
         </div>
-    </nav>
 
-    <!-- Hero Section -->
-    <section class="bg-blue-100 py-20 text-center">
-        <h2 class="text-4xl font-bold text-blue-800">
-            Selamat Datang di KampusKu
-        </h2>
-
-        <p class="mt-4 text-gray-600">
-            Temukan berbagai informasi dan kegiatan kampus di sini.
-        </p>
-
-        <button class="mt-6 bg-blue-700 text-white px-6 py-3 rounded-lg">
-            Pelajari Selengkapnya
-        </button>
-    </section>
-
-    <!-- About -->
-    <section id="about" class="max-w-6xl mx-auto py-12 px-6">
-        <h2 class="text-2xl font-bold text-gray-800 text-center">
-            Tentang Kami
-        </h2>
-
-        <p class="text-center text-gray-600 mt-4">
-            KampusKu merupakan website yang menyediakan informasi
-            seputar pendidikan, kegiatan, dan berita kampus.
-        </p>
-    </section>
-
-    <!-- Card Informasi -->
-    <section id="informasi" class="max-w-6xl mx-auto py-12 px-6">
-        <h2 class="text-2xl font-bold text-center mb-8">
-            Informasi Kampus
-        </h2>
-
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
-
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Akademik
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Informasi jadwal kuliah dan kegiatan akademik.
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Organisasi
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Informasi organisasi dan kegiatan mahasiswa.
-                </p>
-            </div>
-
-            <div class="bg-white p-6 rounded-xl shadow">
-                <h3 class="text-xl font-bold text-blue-700">
-                    Pengumuman
-                </h3>
-                <p class="text-gray-600 mt-3">
-                    Berbagai pengumuman terbaru dari kampus.
-                </p>
-            </div>
-
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-sky-100 rounded-lg flex items-center justify-center text-4xl">🎨</div>
+          <h3 class="font-bold mt-4">Kreativitas</h3>
+          <p class="text-sm text-slate-500 mt-2">Inspirasi untuk mengembangkan ide dan karya baru.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
         </div>
-    </section>
 
-    <!-- Footer -->
-    <footer class="bg-blue-700 text-white text-center p-5">
-        <p>&copy; 2026 KampusKu. Semua Hak Dilindungi.</p>
-    </footer>
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-indigo-100 rounded-lg flex items-center justify-center text-4xl">💡</div>
+          <h3 class="font-bold mt-4">Inspirasi</h3>
+          <p class="text-sm text-slate-500 mt-2">Berbagai ide positif untuk aktivitas sehari-hari.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-cyan-100 rounded-lg flex items-center justify-center text-4xl">💻</div>
+          <h3 class="font-bold mt-4">Teknologi</h3>
+          <p class="text-sm text-slate-500 mt-2">Mengenal perkembangan teknologi masa kini.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-blue-100 rounded-lg flex items-center justify-center text-4xl">🌱</div>
+          <h3 class="font-bold mt-4">Lingkungan</h3>
+          <p class="text-sm text-slate-500 mt-2">Belajar menjaga lingkungan agar tetap nyaman.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
+        </div>
+
+        <div class="bg-white rounded-xl p-5 shadow-sm">
+          <div class="h-28 bg-sky-100 rounded-lg flex items-center justify-center text-4xl">🚀</div>
+          <h3 class="font-bold mt-4">Pengembangan</h3>
+          <p class="text-sm text-slate-500 mt-2">Mengembangkan kemampuan dan potensi diri.</p>
+          <a href="#" class="inline-block mt-4 text-blue-600 text-sm font-semibold">Selengkapnya →</a>
+        </div>
+
+      </div>
+    </main>
+  </div>
+
+  <!-- Footer -->
+  <footer class="text-center bg-white p-5 mt-6 text-sm text-slate-500">
+    © 2026 BlueSky. Dibuat dengan Tailwind CSS.
+  </footer>
 
 </body>
 </html>
